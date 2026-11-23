@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-16",
+ "generated": "2026-11-23",
  "categories": [
   {
    "title": "Program your radio",
@@ -9,15 +9,15 @@
      "repo": "kk7ds/chirp",
      "url": "https://github.com/kk7ds/chirp",
      "desc": "Free programming software for hundreds of radios. The CSVs on this site load straight into it.",
-     "stars": 607,
-     "pushed": "2026-11-15",
+     "stars": 612,
+     "pushed": "2026-11-22",
      "archived": false
     },
     {
      "repo": "hmatuschek/qdmr",
      "url": "https://github.com/hmatuschek/qdmr",
      "desc": "Codeplug programming for DMR radios. The CHIRP of digital voice.",
-     "stars": 368,
+     "stars": 369,
      "pushed": "2026-09-13",
      "archived": false
     }
@@ -31,16 +31,16 @@
      "repo": "Hamlib/Hamlib",
      "url": "https://github.com/Hamlib/Hamlib",
      "desc": "The rig-control library working behind most logging and digital-mode software.",
-     "stars": 866,
-     "pushed": "2026-11-11",
+     "stars": 869,
+     "pushed": "2026-11-20",
      "archived": false
     },
     {
      "repo": "wavelog/wavelog",
      "url": "https://github.com/wavelog/wavelog",
      "desc": "Self-hosted web logbook, the actively developed successor to Cloudlog.",
-     "stars": 593,
-     "pushed": "2026-11-16",
+     "stars": 596,
+     "pushed": "2026-11-23",
      "archived": false
     },
     {
@@ -69,32 +69,32 @@
      "repo": "meshcore-dev/MeshCore",
      "url": "https://github.com/meshcore-dev/MeshCore",
      "desc": "The LoRa mesh this site favors: routed through designated repeaters, with room servers for group chat.",
-     "stars": 4067,
-     "pushed": "2026-11-15",
+     "stars": 4130,
+     "pushed": "2026-11-23",
      "archived": false
     },
     {
      "repo": "meshtastic/firmware",
      "url": "https://github.com/meshtastic/firmware",
      "desc": "The biggest LoRa mesh community. Flood-routed, huge hardware support.",
-     "stars": 8590,
-     "pushed": "2026-11-16",
+     "stars": 8625,
+     "pushed": "2026-11-23",
      "archived": false
     },
     {
      "repo": "aredn/aredn",
      "url": "https://github.com/aredn/aredn",
      "desc": "Ham-licensed high-bandwidth IP mesh firmware for off-the-shelf WiFi gear.",
-     "stars": 267,
-     "pushed": "2026-11-16",
+     "stars": 269,
+     "pushed": "2026-11-21",
      "archived": false
     },
     {
      "repo": "markqvist/Reticulum",
      "url": "https://github.com/markqvist/Reticulum",
      "desc": "A cryptographic network stack that runs over LoRa, packet radio, or any byte pipe.",
-     "stars": 7728,
-     "pushed": "2026-11-15",
+     "stars": 7763,
+     "pushed": "2026-11-20",
      "archived": false
     }
    ]
@@ -107,16 +107,16 @@
      "repo": "AlexandreRouma/SDRPlusPlus",
      "url": "https://github.com/AlexandreRouma/SDRPlusPlus",
      "desc": "Fast, clean, cross-platform SDR receiver. A great first stop for a new dongle.",
-     "stars": 6571,
-     "pushed": "2026-11-07",
+     "stars": 6595,
+     "pushed": "2026-11-18",
      "archived": false
     },
     {
      "repo": "f4exb/sdrangel",
      "url": "https://github.com/f4exb/sdrangel",
      "desc": "The SDR swiss army knife: transmit and receive, dozens of demodulators.",
-     "stars": 4172,
-     "pushed": "2026-11-15",
+     "stars": 4182,
+     "pushed": "2026-11-22",
      "archived": false
     },
     {
@@ -131,7 +131,7 @@
      "repo": "SatDump/SatDump",
      "url": "https://github.com/SatDump/SatDump",
      "desc": "Decode weather satellites and a whole zoo of downlinks, pictures included.",
-     "stars": 2541,
+     "stars": 2581,
      "pushed": "2026-11-03",
      "archived": false
     },
@@ -139,16 +139,16 @@
      "repo": "ka9q/ka9q-radio",
      "url": "https://github.com/ka9q/ka9q-radio",
      "desc": "Hundreds of simultaneous channels from one SDR, from Phil Karn KA9Q.",
-     "stars": 358,
-     "pushed": "2026-11-12",
+     "stars": 361,
+     "pushed": "2026-11-18",
      "archived": false
     },
     {
      "repo": "luarvique/openwebrx",
      "url": "https://github.com/luarvique/openwebrx",
      "desc": "OpenWebRX+, a web SDR receiver your whole club can tune at once.",
-     "stars": 657,
-     "pushed": "2026-11-13",
+     "stars": 662,
+     "pushed": "2026-11-22",
      "archived": false
     }
    ]
@@ -161,7 +161,7 @@
      "repo": "wb2osz/direwolf",
      "url": "https://github.com/wb2osz/direwolf",
      "desc": "The software TNC behind most APRS igates and packet setups.",
-     "stars": 2083,
+     "stars": 2088,
      "pushed": "2026-11-16",
      "archived": false
     },
@@ -169,8 +169,8 @@
      "repo": "g4klx/MMDVM-Host",
      "url": "https://github.com/g4klx/MMDVM-Host",
      "desc": "The software heart of most digital-voice hotspots.",
-     "stars": 454,
-     "pushed": "2026-11-16",
+     "stars": 456,
+     "pushed": "2026-11-21",
      "archived": false
     }
    ]
@@ -183,15 +183,15 @@
      "repo": "merbanan/rtl_433",
      "url": "https://github.com/merbanan/rtl_433",
      "desc": "Decode the 433 and 915 MHz chatter around you: weather stations, tire sensors, doorbells.",
-     "stars": 7934,
-     "pushed": "2026-11-14",
+     "stars": 7947,
+     "pushed": "2026-11-23",
      "archived": false
     },
     {
      "repo": "flightaware/dump1090",
      "url": "https://github.com/flightaware/dump1090",
      "desc": "Track the aircraft over your house via ADS-B with a $30 dongle.",
-     "stars": 1152,
+     "stars": 1154,
      "pushed": "2026-11-03",
      "archived": false
     },
@@ -199,7 +199,7 @@
      "repo": "csete/gpredict",
      "url": "https://github.com/csete/gpredict",
      "desc": "Real-time satellite tracking and pass prediction for working the birds.",
-     "stars": 1206,
+     "stars": 1210,
      "pushed": "2026-11-15",
      "archived": false
     }
